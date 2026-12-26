@@ -1,0 +1,5 @@
+{sitename}
+{login}
+{domain}
+admin
+administrator

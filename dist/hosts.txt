@@ -1,0 +1,6 @@
+# format: URL [login1 login2 ...] [cms=wordpress|joomla|drupal|modx|bitrix|opencart|magento|dle|isp|ftp] [totp=SECRET] [otp=123456]
+# contoh:
+# http://target.test/wp-login.php
+# http://target.test/ admin editor cms=wordpress
+# http://target.test/administrator/index.php cms=joomla totp=JBSWY3DPEHPK3PXP
+# ftp://ftp.target.test cms=ftp
