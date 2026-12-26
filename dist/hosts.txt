@@ -3,4 +3,8 @@
 # http://target.test/wp-login.php
 # http://target.test/ admin editor cms=wordpress
 # http://target.test/administrator/index.php cms=joomla totp=JBSWY3DPEHPK3PXP
+# http://shop.test/admin/index.php?route=common/login cms=opencart
+# http://shop.test/admin/ cms=opencart
+# http://shop.test cms=opencart
+# http://magento.test/admin cms=magento
 # ftp://ftp.target.test cms=ftp
