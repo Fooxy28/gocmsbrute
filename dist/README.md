@@ -22,4 +22,4 @@ Mode modern: `--browser auto|always`, `--captcha-provider 2captcha|anticaptcha -
 `--totp-secret SECRET`, `--totp-file FILE`, `--rate N`, `--resume --state state.json`,
 `--report-url URL --report-token TOKEN`, `--db-check --db-link URL --db-key KEY`.
 
-Dokumentasi lengkap: `../gocmsbrute/README.md`.
+Dokumentasi lengkap: `../README.md`.
